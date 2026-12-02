@@ -16,7 +16,10 @@
 		integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
 		crossorigin="anonymous"
 	/>
-	<link rel="stylesheet" href="assets/css/style.css?v=2" />
+	<link rel="stylesheet" href="assets/css/style.css?v=6" />
+	<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+	<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+	<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
 </head>
 <body>
 	<header class="site-header">
@@ -49,35 +52,39 @@
 			</div>
 
 			<!-- Op-amp integrator: input resistor, feedback capacitor, output. -->
-			<svg class="hero-figure" width="300" height="217" viewBox="0 0 360 260" fill="none" role="img" aria-label="Schematic of an op-amp integrator circuit">
-				<g class="wire" fill="none" stroke="#6f6a5e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-					<line x1="20" y1="96" x2="70" y2="96" />
-					<rect x="70" y="88" width="46" height="16" />
-					<line x1="116" y1="96" x2="196" y2="96" />
-					<line x1="196" y1="150" x2="224" y2="150" />
-					<line x1="224" y1="150" x2="224" y2="166" />
-					<path d="M196 68 L196 178 L286 123 Z" />
-					<line x1="286" y1="123" x2="340" y2="123" />
-					<line x1="316" y1="123" x2="316" y2="46" />
-					<line x1="316" y1="46" x2="150" y2="46" />
-					<line x1="150" y1="46" x2="150" y2="96" />
-					<line x1="214" y1="166" x2="234" y2="166" />
-					<line x1="218" y1="171" x2="230" y2="171" />
-					<line x1="221" y1="176" x2="227" y2="176" />
+			<svg class="hero-figure" width="300" height="178" viewBox="0 0 344 190" fill="none" role="img" aria-label="Schematic of an op-amp integrator circuit">
+				<g class="wire" fill="none" stroke="#6f6a5e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+					<!-- input: Vin -> resistor -> junction -> inverting input -->
+					<line x1="16" y1="105" x2="54" y2="105" />
+					<rect x="54" y="98" width="40" height="14" />
+					<line x1="94" y1="105" x2="160" y2="105" />
+					<!-- non-inverting input -> ground -->
+					<line x1="160" y1="145" x2="135" y2="145" />
+					<line x1="135" y1="145" x2="135" y2="155" />
+					<line x1="120" y1="155" x2="150" y2="155" />
+					<line x1="125" y1="160" x2="145" y2="160" />
+					<line x1="130" y1="165" x2="140" y2="165" />
+					<!-- op-amp body -->
+					<path d="M160 80 L160 170 L250 125 Z" />
+					<!-- output -->
+					<line x1="250" y1="125" x2="300" y2="125" />
+					<!-- feedback loop, broken for the capacitor -->
+					<line x1="270" y1="125" x2="270" y2="55" />
+					<line x1="270" y1="55" x2="205" y2="55" />
+					<line x1="205" y1="47" x2="205" y2="63" />
+					<line x1="193" y1="47" x2="193" y2="63" />
+					<line x1="193" y1="55" x2="125" y2="55" />
+					<line x1="125" y1="55" x2="125" y2="105" />
 				</g>
 				<g class="node" fill="#6f6a5e" stroke="none">
-					<circle cx="150" cy="96" r="3" />
-					<circle cx="316" cy="123" r="3" />
+					<circle cx="125" cy="105" r="3" />
+					<circle cx="270" cy="125" r="3" />
 				</g>
-				<g class="cap" fill="none" stroke="#e8a13c" stroke-width="1.5" stroke-linecap="round">
-					<line x1="224" y1="38" x2="224" y2="54" />
-					<line x1="234" y1="38" x2="234" y2="54" />
-				</g>
-				<text class="glyph" x="226" y="112">&#8747;</text>
-				<text class="lbl" x="14" y="86">V<tspan dy="3" font-size="9">in</tspan></text>
-				<text class="lbl" x="344" y="127">V<tspan dy="3" font-size="9">out</tspan></text>
-				<text class="lbl" x="202" y="90">&#8722;</text>
-				<text class="lbl" x="203" y="153">+</text>
+				<text class="glyph" x="188" y="136">&#8747;</text>
+				<text class="lbl" x="6" y="97">V<tspan dy="3" font-size="9">in</tspan></text>
+				<text class="lbl" x="304" y="129">V<tspan dy="3" font-size="9">out</tspan></text>
+				<text class="sign" x="168" y="100">&#8722;</text>
+				<text class="sign" x="168" y="150">+</text>
 			</svg>
 		</section>
 
@@ -87,8 +94,8 @@
 				<p>
 					I&rsquo;ve always loved building things and figuring out how they work.
 					I&rsquo;m a computer engineering student at CU&nbsp;Boulder in my last
-					semester, graduating Fall&nbsp;2026. My interests run wide &mdash; sometimes
-					too wide &mdash; across control theory, embedded systems, AI, homelabbing,
+					semester, graduating Fall&nbsp;2026. My interests run wide (sometimes
+					too wide) across control theory, embedded systems, AI, homelabbing,
 					networking and network security, and computer architecture. I most enjoy
 					working at the boundary between hardware and software; I think it&rsquo;s the
 					most interesting abstraction in the whole stack that makes a computer work.
@@ -186,6 +193,7 @@
 					<p class="tags">
 						<span>PyTorch</span><span>Adversarial ML</span><span>Security</span>
 					</p>
+					<p class="repo-link"><a href="https://github.com/caskeyvl/adversarial-machine-learning" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
 				</div>
 			</article>
 

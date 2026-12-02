@@ -48,8 +48,7 @@ a:hover { text-decoration: underline; }
 	align-items: center;
 	gap: 1.5rem;
 	padding: 0.85rem var(--gutter);
-	background: color-mix(in srgb, var(--bg) 88%, transparent);
-	backdrop-filter: blur(6px);
+	background: var(--bg);
 	border-bottom: 1px solid var(--rule);
 }
 
@@ -169,20 +168,20 @@ main {
 	stroke-linejoin: round;
 }
 .hero-figure .node { fill: var(--diagram); }
-.hero-figure .cap {
-	stroke: var(--accent);
-	stroke-width: 1.5;
-	stroke-linecap: round;
-}
 .hero-figure .glyph {
 	fill: var(--accent);
 	font-family: var(--sans);
-	font-size: 26px;
+	font-size: 30px;
 }
 .hero-figure .lbl {
 	fill: var(--text-dim);
 	font-family: var(--mono);
-	font-size: 11px;
+	font-size: 12px;
+}
+.hero-figure .sign {
+	fill: var(--text-dim);
+	font-family: var(--sans);
+	font-size: 13px;
 }
 
 /* --- experience ------------------------------------------------- */
@@ -262,6 +261,7 @@ main {
 	gap: 0.6rem;
 }
 .project-body p { margin: 0 0 0.9rem; max-width: 40rem; }
+.repo-link { margin: 0.6rem 0 0; font-size: 0.85rem; }
 
 .status {
 	font-family: var(--mono);
