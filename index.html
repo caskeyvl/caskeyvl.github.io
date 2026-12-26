@@ -16,7 +16,7 @@
 		integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
 		crossorigin="anonymous"
 	/>
-	<link rel="stylesheet" href="assets/css/style.css?v=6" />
+	<link rel="stylesheet" href="assets/css/style.css?v=13" />
 	<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
 	<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
 	<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
@@ -32,7 +32,6 @@
 		</nav>
 		<div class="socials">
 			<a href="https://github.com/caskeyvl" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
-			<a href="https://www.linkedin.com/in/logan-caskey-974b48259" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
 			<a href="mailto:caskeyvl@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
 		</div>
 	</header>
@@ -42,12 +41,12 @@
 			<div class="hero-text">
 				<h1>Logan Caskey</h1>
 				<p class="lede">
-					Computer engineering student at CU&nbsp;Boulder. I work at the boundary
+					Electrical &amp; computer engineering graduate of CU&nbsp;Boulder. I work at the boundary
 					between hardware and software &mdash; embedded systems, control, FPGA logic,
 					and the analog circuits underneath.
 				</p>
 				<p class="now">
-					<span>Currently</span> building a Game Boy with expanded functionality from scratch on an FPGA, later to be redesigned on a custom PCB with a custom case.
+					<span>Currently</span> continuing an old project I once started, in which I redesign a Gameboy Advance on an FPGA with upgraded functionality/modernization. 
 				</p>
 			</div>
 
@@ -93,16 +92,17 @@
 			<div class="prose">
 				<p>
 					I&rsquo;ve always loved building things and figuring out how they work.
-					I&rsquo;m a computer engineering student at CU&nbsp;Boulder in my last
-					semester, graduating Fall&nbsp;2026. My interests run wide (sometimes
-					too wide) across control theory, embedded systems, AI, homelabbing,
-					networking and network security, and computer architecture. I most enjoy
-					working at the boundary between hardware and software; I think it&rsquo;s the
-					most interesting abstraction in the whole stack that makes a computer work.
+					I&rsquo;m a recent electrical &amp; computer engineering graduate from CU&nbsp;Boulder.
+                    My interests run wide (sometimes too wide) across control theory, embedded systems, AI,
+                    homelabbing, networking and network security, and computer architecture. I most enjoy
+					working at the boundary between hardware and software, I think it&rsquo;s the
+					most interesting abstraction in the whole stack that makes computers work.
 				</p>
 				<p>
-					In my spare time I ski and snowboard, climb, hike, play video games, and
-					read.
+					In my spare time I like to spend my time outdoors, doing things like camping, hiking,
+                    climbing, skiing, snowboarding, dirtbiking, and anything else I can do to keep me active
+                    and enjoy the outdoors. Beyond that I also enjoy playing video games and tinkering with them, 
+                    and enjoy reading.
 				</p>
 			</div>
 		</section>
@@ -127,6 +127,7 @@
 					<p class="tags">
 						<span>Altium</span><span>Analog design</span><span>Qt / QML</span><span>Embedded Linux</span><span>Docker</span>
 					</p>
+					<p class="repo-link"><a href="https://github.com/caskeyvl/Jurassic-Spark-Analog-Computer" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
 				</div>
 			</article>
 
@@ -152,48 +153,75 @@
 			<h2>Featured projects</h2>
 
 			<article class="project">
-				<div class="thumb" aria-hidden="true"></div>
+				<a class="render" href="assets/img/instrument-droid-render.webp" target="_blank" rel="noopener noreferrer"><img class="thumb" src="assets/img/instrument-droid-render.webp" alt="Top view of the 4-layer Instrument Droid circuit board, rendered from its Gerber files" /></a>
 				<div class="project-body">
-					<h3>FPGA Game Boy <span class="status">In progress</span></h3>
+					<h3>&ldquo;Instrument Droid&rdquo; &mdash; Source Resistance Analyzer</h3>
 					<p>
-						A Game Boy built from scratch on an FPGA &mdash; SM83 CPU core and PPU in
-						SystemVerilog, working toward a custom FPGA-based PCB. The CPU core
-						currently runs instruction-test ROMs.
+						A standalone 4-layer board that measures the output resistance of any voltage source by pulsing a controlled load and watching how far the voltage sags. It worked on the first bring-up, matched a known test resistance, and agreed within 1% across both current ranges. It also found that a 9&nbsp;V adapter doesn&rsquo;t cut out until 1.6&times; its rated current.
 					</p>
 					<p class="tags">
-						<span>SystemVerilog</span><span>FPGA</span><span>Computer architecture</span>
+						<span>Altium</span><span>4-layer PCB</span><span>ATmega328P</span><span>I2C</span><span>Mixed-signal</span>
 					</p>
+					<p class="repo-link"><a href="assets/pdf/pcb/Board 4 Report.pdf" target="_blank" rel="noopener noreferrer">Read the report</a></p>
 				</div>
 			</article>
 
 			<article class="project">
-				<div class="thumb" aria-hidden="true"></div>
+				<a class="render" href="assets/img/golden-arduino-render.webp" target="_blank" rel="noopener noreferrer"><img class="thumb" src="assets/img/golden-arduino-render.webp" alt="Top view of the Golden Arduino circuit board, rendered from its Gerber files" /></a>
 				<div class="project-body">
-					<h3>Autonomous Robot Car</h3>
+					<h3>&ldquo;Golden Arduino&rdquo; &mdash; Custom ATmega328P Board</h3>
 					<p>
-						<!-- TODO Logan: correct to what you actually did -->
-						Characterized the drivetrain motors from measured data, built a model of
-						the platform, and closed the loop on position and heading control.
+						A two-layer redesign of the Arduino Uno with a continuous ground plane, designed, assembled, and brought up by me. In a matched switching-noise test, its 5&nbsp;V rail dipped 280&nbsp;mV against 400&nbsp;mV on a commercial Uno &mdash; about 30% less.
 					</p>
 					<p class="tags">
-						<span>Embedded C</span><span>Control systems</span><span>System identification</span>
+						<span>Altium</span><span>PCB design</span><span>Board bring-up</span><span>Oscilloscope</span>
 					</p>
+					<p class="repo-link"><a href="assets/pdf/pcb/Board 3 Report.pdf" target="_blank" rel="noopener noreferrer">Read the report</a></p>
 				</div>
 			</article>
 
-			<article class="project">
-				<div class="thumb" aria-hidden="true"></div>
+			<article class="project no-thumb">
 				<div class="project-body">
-					<h3>Adversarial Attack on Face Recognition</h3>
+					<h3>"Labyrinth" &mdash; RTOS Tilt-Maze Game</h3>
 					<p>
-						Adversarial perturbations that make a face-recognition model misidentify
-						one person as another, while the image looks unchanged to a human.
-						Partnered course project.
+						A tilt-controlled maze game on an STM32F429i-DISC1, final project for
+						RTOS. Six FreeRTOS tasks coordinated through four mutexes and three
+						event flags read the gyro, run the physics, and draw a randomly generated
+						maze. Keeping gyro drift under control was the hardest part.
 					</p>
 					<p class="tags">
-						<span>PyTorch</span><span>Adversarial ML</span><span>Security</span>
+						<span>FreeRTOS</span><span>Embedded C</span><span>Real-time systems</span>
 					</p>
-					<p class="repo-link"><a href="https://github.com/caskeyvl/adversarial-machine-learning" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+					<p class="repo-link"><a href="https://github.com/caskeyvl/stm32-labyrinth" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+				</div>
+			</article>
+
+			<article class="project no-thumb">
+				<div class="project-body">
+					<h3>&ldquo;HALO&rdquo; &mdash; AI Home Security Assistant</h3>
+					<p>
+						A Raspberry Pi 5 with a Hailo-8 accelerator watches my front door and tells me apart from strangers, while an ESP32 with a MEMS microphone listens for knocks and speech. A locally hosted LLM writes the replies, which HALO says out loud, and it texts me alerts over Telegram.
+					</p>
+					<p class="tags">
+						<span>ESP32</span><span>Edge AI</span><span>Raspberry Pi</span>
+					</p>
+					<p class="repo-link"><a href="https://github.com/caskeyvl/HALO" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
+				</div>
+			</article>
+
+			<article class="project no-thumb">
+				<div class="project-body">
+					<h3>RISC-V Pipelined CPU</h3>
+					<p>
+						A 5-stage pipelined CPU in SystemVerilog, built up over a semester from
+						course-provided scaffolding. It runs the RV32I arithmetic, logic, jump,
+						and branch instructions, with data forwarding and pipeline flushing on
+						taken branches.
+					</p>
+					<p class="tags">
+						<span>SystemVerilog</span><span>Computer architecture</span><span>RTL design</span>
+					</p>
+					<p class="repo-link"><a href="https://github.com/caskeyvl/riscv-pipelined-cpu" target="_blank" rel="noopener noreferrer">View on GitHub</a></p>
 				</div>
 			</article>
 
@@ -207,7 +235,6 @@
 				<p class="contact-lines">
 					<a href="mailto:caskeyvl@gmail.com">caskeyvl@gmail.com</a>
 					<a href="https://github.com/caskeyvl" target="_blank" rel="noopener noreferrer">github.com/caskeyvl</a>
-					<a href="https://www.linkedin.com/in/logan-caskey-974b48259" target="_blank" rel="noopener noreferrer">linkedin.com/in/logan-caskey</a>
 				</p>
 			</div>
 		</section>
